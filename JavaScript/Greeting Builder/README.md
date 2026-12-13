@@ -1,4 +1,4 @@
-# Server Performance Stats
+# Greeting Builder
 A JavaScript program to print simple greeting.  
 
 ## Getting Started
